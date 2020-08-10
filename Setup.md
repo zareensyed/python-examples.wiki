@@ -1,0 +1,3 @@
+- Install libs into specific python installation
+  - python3 -m pip list
+  - python3 -m pip install boto3
